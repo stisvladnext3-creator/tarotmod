@@ -1,0 +1,24 @@
+{
+  "generator": "OpenAI ImageGen",
+  "created": "2026-10-19",
+  "source_symbol": "Wiccan pentacle, a five-pointed pentagram inside a circle; modern Pagan religious symbol. Artistic game seal, not a historical artifact reproduction.",
+  "symbol_source": "https://www.cem.va.gov/cem/hmm/emblems.asp#37",
+  "knife_reference": "User-supplied photograph image(20261019-103525).png; carved amethyst knife.",
+  "assets": [
+    {
+      "key": "ritual_knife",
+      "prompt": "Use case: stylized-concept. Asset type: production Minecraft inventory and handheld item texture, on truly transparent background. Input image 1 is the REFERENCE for the amethyst knife's silhouette, stone colors, carved handle and proportions. Recreate the same recognizable short ornamental knife as a polished Minecraft pixel-art ITEM SPRITE, not a 3D model or a photograph. Entire knife carved from translucent purple AMETHYST: broad gently curved pointed blade with pale lavender sharp edge and dark purple crystalline interior, a small pale amethyst crossguard, short sculpted handle resembling the reference's pointed animal/dragon-head carving. No gold and no metal blade. Diagonal composition with blade tip pointing LOWER LEFT and handle pointing UPPER RIGHT, fully inside frame with 12 percent transparent margins. Crisp deliberate pixel-art at approximately 64 logical pixels, restrained violet/lilac and milky white mineral highlights, readable silhouette at small inventory size. Exactly one isolated knife. No hands, floor, cast shadow, scene, border, watermark, readable text or the measurement label from the photograph. Retain actual transparency.",
+      "source_file": "art-source/visual-1.4.1/ritual_knife.png"
+    },
+    {
+      "key": "blank_spirit_mark",
+      "prompt": "Use case: stylized-concept. Asset type: production Minecraft inventory item sprite for a blank spirit seal. One isolated round ivory beeswax ritual seal medallion on a small aged parchment backing, tiny burgundy ribbon ends below. The face is shown almost FRONT-ON so its symbol is perfectly legible. Its central engraved symbol is the real WICCAN PENTACLE: EXACTLY FIVE straight interconnected star points, ONE point upright at the top and TWO low points, all enclosed in ONE unbroken circular ring. Five-pointed pentagram inside a circle, clear symmetric unambiguous geometry, NOT six, seven or eight points. Deep plum engraved lines on warm pale wax, subtle antique brass edging. Absolutely no other sigils, letters, animal faces, pseudo-runes, gemstones, text or symbols. This is the unbound blank spirit seal used to take a mob imprint. Fine polished Minecraft pixel-art at approximately 64 logical pixels, simple tactile wax with a slightly uneven pressed rim, readable at 16 pixels. Genuine transparent background, fully inside frame with 12 percent margin. No hands, floor, cast shadow, UI, watermark.",
+      "source_file": "art-source/visual-1.4.1/blank_spirit_mark.png"
+    },
+    {
+      "key": "pig_carcass_cubic",
+      "prompt": "Use case: stylized-concept. Asset type: Minecraft inventory sprite. A BLOCKY MINECRAFT PIG CARCASS hanging upside down by two hind legs from a little iron gambrel and short hemp loop. Make its geometry strictly like a vanilla Minecraft pig: ONE RECTANGULAR BOX torso, CUBIC pig head low down with a smaller RECTANGULAR snout, FOUR straight RECTANGULAR legs, tiny square ears. Two hind legs point upward to the hanger; two front legs hang downward near the head. Flat planar cube faces and right angles, regular blocky pig proportions. Pink pig skin with familiar large Minecraft pixels, no organic smoothing, no round or tapered torso, no facets approximating ellipsoids, no cylinders on the animal, no realistic anatomy. Clean animal game asset with intact skin, no organs or gore. Beautiful crisp pixel art, isometric three-quarter view, exact recognizable vanilla Minecraft pig look, 64 logical pixel detail. ONE isolated item centered, short rope and entire pig inside frame, 12 percent margin. True transparent background. No floor, pedestal, cast shadow, text, labels, UI, watermark.",
+      "source_file": "art-source/visual-1.4.1/pig_carcass_cubic.png"
+    }
+  ]
+}

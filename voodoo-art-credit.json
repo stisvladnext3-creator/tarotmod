@@ -1,0 +1,6 @@
+{
+  "file": "voodoo-burlap-generated.png",
+  "creation": "OpenAI built-in image generation",
+  "prompt": "Use case: stylized-concept. Asset type: small tileable material texture for a Minecraft Java mod's 3D voodoo dolls. Create one seamless square burlap fabric texture, coarse tan brown hessian weave, deliberate crisp pixel art with 32 by 32 logical pixels, very subtle dark brown stitched seams near the edges, warm ochre threads, subdued colors suitable for Minecraft resource packs. Flat front orthographic unlit albedo material, edge-to-edge woven cloth surface only. No doll, no objects, no border, no text, no labels, no watermark, no shadows, no background outside the material. The texture will be UV mapped onto a small stitched voodoo doll body.",
+  "usage": "Downsampled to 32x32 for UV-mapped native doll models. Mob faces reference installed Minecraft textures; vanilla pixels are not redistributed."
+}
