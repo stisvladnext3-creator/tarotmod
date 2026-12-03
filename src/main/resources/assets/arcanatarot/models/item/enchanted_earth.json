@@ -1,0 +1,18 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "arcanatarot:item/enchanted_earth_icon"
+  },
+  "base": {
+    "parent": "arcanatarot:item/native/enchanted_earth"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "arcanatarot:item/enchanted_earth_icon"
+      }
+    }
+  }
+}

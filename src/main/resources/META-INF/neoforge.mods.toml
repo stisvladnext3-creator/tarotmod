@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="arcanatarot"
+version="1.5.0"
+displayName="Arcana Tarot"
+authors="Arcana Tarot Project"
+description="Tarot divination, incense, voodoo dolls, incantations and multiblock world rituals."
+[[dependencies.arcanatarot]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.262,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.arcanatarot]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.arcanatarot]]
+modId="jei"
+type="optional"
+versionRange="[19.64,)"
+ordering="AFTER"
+side="CLIENT"

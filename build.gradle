@@ -3,7 +3,7 @@ plugins {
     id 'net.neoforged.moddev' version '2.0.148'
 }
 group = 'com.arcanatarot'
-version = '1.4.1+mc1.21.1'
+version = '1.5.0+mc1.21.1'
 base { archivesName = 'arcana-tarot' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 java.withSourcesJar()
@@ -51,6 +51,6 @@ tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 tasks.named('jar') {
     exclude 'com/arcanatarot/test/**'
     exclude 'data/arcanatarot/structure/test_empty.nbt'
-    from(['ART_CREDITS.json', 'LICENSE', 'SOURCES.md', 'WITCHCRAFT_GUIDE.md', 'CHANGELOG_1.2.0.md', 'CHANGELOG_1.3.0.md', 'CHANGELOG_1.4.0.md', 'CHANGELOG_1.4.1.md', 'RITUALS_GUIDE.md', 'art-source/visual-1.4.1-generations.json', 'art-source/visual-1.4.0-generations.json', 'art-source/ritual-art-credit.json', 'art-source/voodoo-art-credit.json']) { into 'META-INF/arcanatarot' }
+    from(['ART_CREDITS.json', 'LICENSE', 'SOURCES.md', 'WITCHCRAFT_GUIDE.md', 'CHANGELOG_1.2.0.md', 'CHANGELOG_1.3.0.md', 'CHANGELOG_1.4.0.md', 'CHANGELOG_1.4.1.md', 'CHANGELOG_1.5.0.md', 'RITUALS_GUIDE.md', 'art-source/visual-1.4.1-generations.json', 'art-source/visual-1.4.0-generations.json', 'art-source/ritual-art-credit.json', 'art-source/voodoo-art-credit.json']) { into 'META-INF/arcanatarot' }
 }
 tasks.named('sourcesJar') { exclude 'com/arcanatarot/test/**' }

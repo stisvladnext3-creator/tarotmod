@@ -1,0 +1,28 @@
+{
+  "version": "1.3.0",
+  "assets": [
+    {
+      "source": "rituals/ritual-floor-generated.png",
+      "creator": "OpenAI image generation, 2026-10-18",
+      "use": "Generated source albedo; mechanically downsampled and sliced for Minecraft native JSON geometry",
+      "description": "ritual-floor",
+      "prompt": "Use case: stylized-concept. Asset type: production albedo texture for one Minecraft mod ritual floor spanning three by three blocks. A perfectly orthographic top-down square floor of dark charcoal stone slabs. Across the entire square: one clean five-pointed pentagram inside a circle, painted dark crimson red, with subtle dried blood smears around it, small sparse occult scratches without letters. The pentagram must have exactly five points and be fully visible, large and centered. Aesthetic: crisp low resolution Minecraft pixel art, muted charcoal, iron grey and dark red. Flat unlit albedo, no perspective, no shading, no bevels, no candle objects, no stand, no animals, no gore, no labels, no border or frame, no watermark. Edge-to-edge stone texture, evenly exposed. This will be downsampled to a 96 by 96 pixel texture and sliced into nine 32 by 32 floor tiles. Keep the five-pointed star lines thick and legible."
+    },
+    {
+      "source": "rituals/chant-cloth-generated.png",
+      "creator": "OpenAI image generation, 2026-10-18",
+      "use": "Generated source albedo; mechanically downsampled and sliced for Minecraft native JSON geometry",
+      "description": "chant-cloth",
+      "prompt": "Use case: stylized-concept. Asset type: tileable square albedo fabric texture for a Minecraft incantation workbench. Deep burgundy-black woven cloth with delicate muted golden stitched crescent moons, small four point stars and an understated circular sigil near the center. Crisp Minecraft pixel-art material with 64 by 64 logical pixels. Flat front orthographic, edge-to-edge textile only, no perspective, no table, no candles, no tools, no writing or letters, no labels, no watermark, no gradients, no scene shadows. Restrained mystical craft bench aesthetic."
+    },
+    {
+      "source": "rituals/salt-ore-generated.png",
+      "creator": "OpenAI image generation, 2026-10-18",
+      "use": "Generated source albedo; mechanically downsampled and sliced for Minecraft native JSON geometry",
+      "description": "salt-ore",
+      "prompt": "Use case: stylized-concept. Asset type: tileable Minecraft salt ore block albedo texture. Square seamless grey Minecraft-like stone texture with a modest cluster of angular off-white and pale pink rock salt mineral crystals embedded flush in the stone. Deliberate crisp pixel art at 32 by 32 logical pixels, opaque edge-to-edge. Looks like a real Minecraft underground ore block surface, balanced sparse crystals, not quartz in netherrack. Flat orthographic unlit texture only, no three-dimensional cube, no perspective, no writing, no labels, no watermark."
+    }
+  ],
+  "native_models": "Original cuboid geometry; Minecraft textures referenced by resource ID, not redistributed.",
+  "no_external_model_runtime": true
+}

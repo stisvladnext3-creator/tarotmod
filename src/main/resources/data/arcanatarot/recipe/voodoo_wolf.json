@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "arcanatarot:blank_voodoo_doll"
+    },
+    {
+      "item": "arcanatarot:spirit_mark_wolf"
+    },
+    {
+      "item": "minecraft:poppy"
+    }
+  ],
+  "result": {
+    "id": "arcanatarot:voodoo_wolf",
+    "count": 1
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "generator": "OpenAI ImageGen",
+  "created": "2026-10-18",
+  "purpose": "Inventory icons and original material albedos; native 3D meshes authored separately.",
+  "assets": [
+    {
+      "key": "syringe_empty",
+      "prompt": "Use case: stylized-concept. Asset type: production inventory icon for a Minecraft dark-fantasy mod. One beautifully crafted antique surgical blood syringe, EMPTY. Recognizable slender clear glass barrel, polished steel piston and finger wings, subtle worn brass collar, fine hollow steel needle. Isometric three-quarter view, pointing diagonally down-left, piston at upper-right. High quality stylized voxel game item art with carefully placed crisp pixels and 64-pixel logical detail, restrained metallic highlights and readable silhouette, matching Minecraft materials. Transparent background with actual alpha. Single isolated item centered with 12 percent margin, completely inside frame. No floor, no pedestal, no cast shadow, no text, no labels, no UI, no watermark, no blood outside the barrel.",
+      "source_file": "art-source/visual-1.4.0/syringe_empty.png"
+    },
+    {
+      "key": "syringe_blood",
+      "prompt": "Use case: stylized-concept. Asset type: production inventory icon for a Minecraft dark-fantasy mod. One beautifully crafted antique surgical blood syringe, FILLED with deep burgundy red liquid INSIDE its clear glass barrel. Recognizable slender glass barrel, polished steel piston and finger wings, subtle worn brass collar, fine hollow steel needle. Isometric three-quarter view, pointing diagonally down-left, piston at upper-right. High quality stylized voxel game item art with carefully placed crisp pixels and 64-pixel logical detail, restrained metallic highlights and readable silhouette, matching Minecraft materials. Transparent background with actual alpha. Single isolated item centered with 12 percent margin, completely inside frame. No floor, no pedestal, no cast shadow, no text, no labels, no UI, no watermark, no blood outside the barrel.",
+      "source_file": "art-source/visual-1.4.0/syringe_blood.png"
+    },
+    {
+      "key": "rock_salt",
+      "prompt": "Use case: stylized-concept. Asset type: production inventory icon for a Minecraft dark-fantasy mod. High quality stylized voxel game item art, carefully placed crisp pixels at about 64 pixel logical detail, sophisticated warm highlights and readable silhouette, matching Minecraft materials. Isometric three-quarter view. One single isolated item centered, fully inside frame, 12 percent margin. Transparent background with actual alpha. No floor, no pedestal, no cast shadow, no text, no labels, no UI, no watermark. A natural large cluster of unrefined ROCK SALT crystals: chunky translucent ivory and faint pale peach cubic mineral crystals growing on a small rough charcoal grey stone base, a few broken crystal fragments immediately attached, realistic mineral growth, beautiful crisp cubical facets. NOT a container. The primary crystals are pale white.",
+      "source_file": "art-source/visual-1.4.0/rock_salt.png"
+    },
+    {
+      "key": "salt_mixture",
+      "prompt": "Use case: stylized-concept. Asset type: production inventory icon for a Minecraft dark-fantasy mod. High quality stylized voxel game item art, carefully placed crisp pixels at about 64 pixel logical detail, sophisticated warm highlights and readable silhouette, matching Minecraft materials. Isometric three-quarter view. One single isolated item centered, fully inside frame, 12 percent margin. Transparent background with actual alpha. No floor, no pedestal, no cast shadow, no text, no labels, no UI, no watermark. An OPEN small burlap ingredient pouch filled with a coarse MIXTURE of white rock salt crystals, dark brown earth grains and a few charcoal crumbs. Folded tan hessian lip, a loose dark red cord around its neck, granular uneven contents clearly visible from above. Low squat pouch silhouette. Rustic handmade occult alchemy ingredient, NO glyphs.",
+      "source_file": "art-source/visual-1.4.0/salt_mixture.png"
+    },
+    {
+      "key": "calcined_salt",
+      "prompt": "Use case: stylized-concept. Asset type: production inventory icon for a Minecraft dark-fantasy mod. High quality stylized voxel game item art, carefully placed crisp pixels at about 64 pixel logical detail, sophisticated warm highlights and readable silhouette, matching Minecraft materials. Isometric three-quarter view. One single isolated item centered, fully inside frame, 12 percent margin. Transparent background with actual alpha. No floor, no pedestal, no cast shadow, no text, no labels, no UI, no watermark. A shallow rough BLACKENED STONE MORTAR BOWL of CALCINED SALT: freshly fired charcoal-black coarse salt grains, scattered ash-grey mineral highlights, a few still-warm muted red embers inside the charcoal. Round stone bowl with thick bevelled lip and small chips, no pestle, no stand. Black and ash grey, distinct from a burlap sack.",
+      "source_file": "art-source/visual-1.4.0/calcined_salt.png"
+    },
+    {
+      "key": "thursday_salt",
+      "prompt": "Use case: stylized-concept. Asset type: production inventory icon for a Minecraft dark-fantasy mod. High quality stylized voxel game item art, carefully placed crisp pixels at about 64 pixel logical detail, sophisticated warm highlights and readable silhouette, matching Minecraft materials. Isometric three-quarter view. One single isolated item centered, fully inside frame, 12 percent margin. Transparent background with actual alpha. No floor, no pedestal, no cast shadow, no text, no labels, no UI, no watermark. A finished sacred THURSDAY SALT ingredient: a small squat dark glazed ceramic ritual JAR, wide OPEN mouth overflowing with coarse black salt crystals. A burnished antique brass rim and thin brass binding, a tiny burgundy wax seal embossed with a simple seven-pointed sun on the side, dark crimson cord. Black salt, charcoal pottery, antique gold, elegant precious crafted reagent. No lid covering the salt.",
+      "source_file": "art-source/visual-1.4.0/thursday_salt.png"
+    },
+    {
+      "key": "enchanted_earth",
+      "prompt": "Use case: stylized-concept. Asset type: production inventory icon for a Minecraft dark-fantasy mod. High quality stylized voxel game item art, carefully placed crisp pixels at about 64 pixel logical detail, sophisticated warm highlights, readable silhouette, matching Minecraft materials. Isometric three-quarter view. One single isolated item centered, fully inside frame, 12 percent margin. Transparent background with actual alpha. No floor, no pedestal, no cast shadow, no readable text, no labels, no UI, no watermark. A small rounded clod of rich dark brown ENCHANTED EARTH, cradled in a low folded burlap wrap with a thin antique brass cord. Tangled pale roots emerge naturally at the sides. Three fine ember-red fissures and a tiny crimson tree-root sigil glow softly on the top of the soil. Small grey pebbles and root fibers, very tactile granular earth, NOT a cubic grass block. Restrained magic.",
+      "source_file": "art-source/visual-1.4.0/enchanted_earth.png"
+    },
+    {
+      "key": "earth_chant_scroll",
+      "prompt": "Use case: stylized-concept. Asset type: production inventory icon for a Minecraft dark-fantasy mod. High quality stylized voxel game item art, carefully placed crisp pixels at about 64 pixel logical detail, sophisticated warm highlights, readable silhouette, matching Minecraft materials. Isometric three-quarter view. One single isolated item centered, fully inside frame, 12 percent margin. Transparent background with actual alpha. No floor, no pedestal, no cast shadow, no readable text, no labels, no UI, no watermark. An exquisite partly UNROLLED EARTH INCANTATION SCROLL of aged ivory parchment, with two dimensional tightly curled rolled edges at top and bottom, dark walnut wooden rods with antique brass endcaps. The visible center shows fine burgundy occult strokes and a simple prominent tree with branching roots emblem. A round deep crimson wax seal attached to a dark red ribbon hangs across the lower right curl. Lovely warm distressed parchment, real thick curled edges, not a flat sheet, no letters.",
+      "source_file": "art-source/visual-1.4.0/earth_chant_scroll.png"
+    },
+    {
+      "key": "salt_chant_scroll",
+      "prompt": "Use case: stylized-concept. Asset type: production inventory icon for a Minecraft dark-fantasy mod. High quality stylized voxel game item art, carefully placed crisp pixels at about 64 pixel logical detail, sophisticated warm highlights, readable silhouette, matching Minecraft materials. Isometric three-quarter view. One single isolated item centered, fully inside frame, 12 percent margin. Transparent background with actual alpha. No floor, no pedestal, no cast shadow, no readable text, no labels, no UI, no watermark. An exquisite partly UNROLLED SALT INCANTATION SCROLL of aged ivory parchment, with two dimensional tightly curled rolled edges at top and bottom, dark walnut wooden rods with antique brass endcaps. The visible center shows fine charcoal occult strokes, antique gold small mineral crystal diagrams and one prominent seven-pointed sun emblem. A round black wax seal embossed with a gold crystal symbol attached to ochre ribbon hangs across the lower left curl. Lovely warm distressed parchment, real thick curled edges, not a flat sheet, no letters.",
+      "source_file": "art-source/visual-1.4.0/salt_chant_scroll.png"
+    },
+    {
+      "key": "pig_carcass",
+      "prompt": "Use case: stylized-concept. Asset type: production inventory icon for a Minecraft dark-fantasy mod. High quality stylized voxel game item art, carefully placed crisp pixels at about 64 pixel logical detail, sophisticated warm highlights, readable silhouette, matching Minecraft materials. Isometric three-quarter view. One single isolated item centered, fully inside frame, 12 percent margin. Transparent background with actual alpha. No floor, no pedestal, no cast shadow, no readable text, no labels, no UI, no watermark. A natural anatomically recognizable dressed PIG CARCASS hanging upside down by its TWO HIND TROTTERS from a short hemp rope loop and a small iron gambrel at the very top. Clearly porcine proportions: plump tapered torso, heavy hind haunches high up, two shorter front legs hanging naturally toward the lower shoulders, a pig's head with recognizable broad snout and floppy triangular ears pointing downward at the very bottom. Pale warm pink-ivory skin, subtle folds, cloven hooves, closed eyes. A medieval butcher shop animal game asset. Solid clean intact skin, no exposed organs or gore. The whole animal and rope fully in frame, realistic pig silhouette adapted to beautifully faceted Minecraft voxel game style, NOT a living standing pig and NOT a human.",
+      "source_file": "art-source/visual-1.4.0/pig_carcass.png"
+    },
+    {
+      "key": "material_atlas",
+      "prompt": "Use case: texture-atlas. Create a PRODUCTION 4 by 4 MATERIAL TEXTURE ATLAS for a high quality Minecraft occult game mod. Square image, full bleed, sixteen equally sized SQUARE panels, exactly four columns and four rows with no gutters, no outlines, no text or labels. Each panel is an ORTHOGRAPHIC FLAT ALBEDO material sample, no objects, no perspective, no cast shadow, no spheres. Fine tasteful pixel-art material detail at about 64 logical pixels per panel, subtle contrast, not noisy. TOP ROW from left to right: brushed silver steel; aged golden brass; very pale blue antique glass with fine glints; deep burgundy blood liquid. SECOND ROW left to right: coarse tan burlap weave; rich dark brown soil with small root fibers; charcoal-black coarse salt crystals; ivory white rock salt crystals. THIRD ROW left to right: black candle wax with subtle vertical drips; dark walnut wood grain; worn dark basalt stone; near-black plum glazed pottery. BOTTOM ROW left to right: soft pale warm PINK-IVORY pig skin with tiny pores and very subtle mottled blush, no hair no wounds; warm aged ivory parchment paper; deep crimson sealing wax; warm tan hemp rope fibers. Preserve clear material separation and exact 4x4 grid. Pixelart game material albedos, unlit diffuse, no lettering, no watermark.",
+      "source_file": "art-source/visual-1.4.0/material_atlas.png"
+    },
+    {
+      "key": "earth_parchment",
+      "prompt": "Use case: texture. Production FLAT FRONT-ON ALBEDO image of an unrolled rectangular aged ivory parchment page for a Minecraft occult scroll 3D model. Fill the entire square image with parchment, no border outside paper, NO perspective, no rolls, no rods, no 3D depth, no seals, no backdrop. A beautifully drawn burgundy TREE OF LIFE WITH LONG BRANCHING ROOTS dominates the center, enclosed in two fine burgundy circles. Small diamond sigils, tiny linework orbiting symbols and ornamental arcs around the circle, careful symmetry, no letters or words. Warm ivory center, subtle fibrous parchment aging and irregular darker toasted edges, elegant and restrained. Crisp sophisticated pixel art at 128 logical pixels, suitable for UV mapping a real 3D scroll. Flat even lighting. Absolutely no readable text, no watermark.",
+      "source_file": "art-source/visual-1.4.0/earth_parchment.png"
+    },
+    {
+      "key": "salt_parchment",
+      "prompt": "Use case: texture. Production FLAT FRONT-ON ALBEDO image of an unrolled rectangular aged ivory parchment page for a Minecraft occult scroll 3D model. Fill the entire square image with parchment, no border outside paper, NO perspective, no rolls, no rods, no 3D depth, no seals, no backdrop. A beautifully drawn antique GOLD SEVEN-POINTED SUN dominates the center, enclosed in two fine charcoal circles. Four small faceted salt crystal diagrams, tiny diamond sigils and ornamental arcs around the circle, careful symmetry, no letters or words. Warm ivory center, subtle fibrous parchment aging and irregular darker toasted edges, elegant and restrained. Crisp sophisticated pixel art at 128 logical pixels, suitable for UV mapping a real 3D scroll. Flat even lighting. Absolutely no readable text, no watermark.",
+      "source_file": "art-source/visual-1.4.0/salt_parchment.png"
+    },
+    {
+      "key": "rock_salt_ore",
+      "prompt": "Use case: game-texture. Production TILEABLE square block-face ALBEDO for Minecraft ROCK SALT ORE in a dark fantasy mod. Flat orthographic front-on surface filling the whole square with no perspective and no 3D cube outline. Dark cool grey natural underground stone with a visible substantial irregular mineral vein of pale ivory-white and very faint peach cubic HALITE salt crystals embedded IN the rock. About one third crystal coverage, clustered chunky crystalline growths with convincing cubic cleavage, naturally fractured basalt host rock. Crisp rich Minecraft pixel-art texture at 64 logical pixels, subtle restrained directional shading on facets, no ambient cast shadow, not photorealistic, no text, no border, no watermark. Seamless rock at all four edges.",
+      "source_file": "art-source/visual-1.4.0/rock_salt_ore.png"
+    }
+  ]
+}

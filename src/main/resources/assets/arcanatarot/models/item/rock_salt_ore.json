@@ -1,0 +1,39 @@
+{
+  "parent": "arcanatarot:block/rock_salt_ore",
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        -12
+      ],
+      "translation": [
+        -3,
+        4.5,
+        -4
+      ],
+      "scale": [
+        0.54,
+        0.54,
+        0.54
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        0,
+        12
+      ],
+      "translation": [
+        -3,
+        4.5,
+        -4
+      ],
+      "scale": [
+        0.54,
+        0.54,
+        0.54
+      ]
+    }
+  }
+}

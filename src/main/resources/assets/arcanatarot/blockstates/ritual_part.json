@@ -1,0 +1,46 @@
+{
+  "variants": {
+    "part=0": {
+      "model": "arcanatarot:block/ritual_tile_0"
+    },
+    "part=1": {
+      "model": "arcanatarot:block/ritual_tile_1"
+    },
+    "part=2": {
+      "model": "arcanatarot:block/ritual_tile_2"
+    },
+    "part=3": {
+      "model": "arcanatarot:block/ritual_tile_3"
+    },
+    "part=4": {
+      "model": "arcanatarot:block/ritual_tile_4"
+    },
+    "part=5": {
+      "model": "arcanatarot:block/ritual_tile_5"
+    },
+    "part=6": {
+      "model": "arcanatarot:block/ritual_tile_6"
+    },
+    "part=7": {
+      "model": "arcanatarot:block/ritual_tile_7"
+    },
+    "part=8": {
+      "model": "arcanatarot:block/ritual_tile_8"
+    },
+    "part=9": {
+      "model": "arcanatarot:block/ritual_post"
+    },
+    "part=10": {
+      "model": "arcanatarot:block/ritual_post"
+    },
+    "part=11": {
+      "model": "arcanatarot:block/ritual_post_top"
+    },
+    "part=12": {
+      "model": "arcanatarot:block/ritual_hook"
+    },
+    "part=13": {
+      "model": "arcanatarot:block/ritual_beam"
+    }
+  }
+}

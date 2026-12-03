@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "lit=false,occupied=false": {
+      "model": "arcanatarot:block/incense_holder"
+    },
+    "lit=true,occupied=false": {
+      "model": "arcanatarot:block/incense_holder"
+    },
+    "lit=false,occupied=true": {
+      "model": "arcanatarot:block/incense_holder_occupied"
+    },
+    "lit=true,occupied=true": {
+      "model": "arcanatarot:block/incense_holder_lit"
+    }
+  }
+}

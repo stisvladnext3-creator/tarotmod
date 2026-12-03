@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "arcanatarot:tarot_cards"
+    },
+    {
+      "tag": "arcanatarot:tarot_cards"
+    },
+    {
+      "tag": "arcanatarot:tarot_cards"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "result": {
+    "id": "arcanatarot:sealed_arcana",
+    "count": 1
+  }
+}

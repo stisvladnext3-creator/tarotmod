@@ -1,0 +1,74 @@
+{
+  "format": "NeoForge OBJ + separate_transforms",
+  "meshes": {
+    "ritual_tile_7": {
+      "faces": 126,
+      "vertices": 440
+    },
+    "filled_blood_syringe": {
+      "faces": 909,
+      "vertices": 3419
+    },
+    "pig_carcass": {
+      "faces": 2048,
+      "vertices": 7604
+    },
+    "ritual_tile_2": {
+      "faces": 771,
+      "vertices": 2694
+    },
+    "thursday_salt": {
+      "faces": 1160,
+      "vertices": 4480
+    },
+    "rock_salt": {
+      "faces": 102,
+      "vertices": 388
+    },
+    "calcined_salt": {
+      "faces": 570,
+      "vertices": 2248
+    },
+    "salt_mixture": {
+      "faces": 678,
+      "vertices": 2640
+    },
+    "chant_table": {
+      "faces": 3745,
+      "vertices": 13655
+    },
+    "enchanted_earth": {
+      "faces": 979,
+      "vertices": 3558
+    },
+    "ritual_site_item": {
+      "faces": 3408,
+      "vertices": 12008
+    },
+    "salt_chant_scroll": {
+      "faces": 1022,
+      "vertices": 3704
+    },
+    "ritual_tile_0": {
+      "faces": 771,
+      "vertices": 2694
+    },
+    "ritual_tile_6": {
+      "faces": 771,
+      "vertices": 2694
+    },
+    "blood_syringe": {
+      "faces": 861,
+      "vertices": 3259
+    },
+    "ritual_tile_8": {
+      "faces": 771,
+      "vertices": 2694
+    },
+    "earth_chant_scroll": {
+      "faces": 986,
+      "vertices": 3584
+    }
+  },
+  "json_and_textures": "valid"
+}

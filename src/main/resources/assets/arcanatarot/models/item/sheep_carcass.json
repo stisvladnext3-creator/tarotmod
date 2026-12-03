@@ -1,0 +1,18 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "arcanatarot:item/sheep_carcass_icon"
+  },
+  "base": {
+    "parent": "arcanatarot:item/native/sheep_carcass"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "arcanatarot:item/sheep_carcass_icon"
+      }
+    }
+  }
+}

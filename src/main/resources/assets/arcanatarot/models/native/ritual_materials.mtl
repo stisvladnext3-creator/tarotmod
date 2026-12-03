@@ -1,0 +1,199 @@
+newmtl steel
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/steel
+
+newmtl brass
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/brass
+
+newmtl glass
+Ka 0 0 0
+Kd 0.95 1 1 0.22
+map_Kd arcanatarot:block/ritual_materials/glass
+
+newmtl blood
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/blood
+
+newmtl burlap
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/burlap
+
+newmtl soil
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/soil
+
+newmtl black_salt
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/black_salt
+
+newmtl white_salt
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/white_salt
+
+newmtl black_wax
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/black_wax
+
+newmtl walnut
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/walnut
+
+newmtl basalt
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/basalt
+
+newmtl pottery
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/pottery
+
+newmtl pig_skin
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/pig_skin
+
+newmtl parchment
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/parchment
+
+newmtl red_wax
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/red_wax
+
+newmtl hemp
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/hemp
+
+newmtl earth_parchment
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/earth_parchment
+
+newmtl salt_parchment
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/salt_parchment
+
+newmtl inner_ear
+Ka 0 0 0
+Kd 0.86 0.63 0.64 1
+map_Kd arcanatarot:block/ritual_materials/pig_skin
+
+newmtl snout
+Ka 0 0 0
+Kd 0.95 0.76 0.74 1
+map_Kd arcanatarot:block/ritual_materials/pig_skin
+
+newmtl hoof
+Ka 0 0 0
+Kd 0.55 0.44 0.39 1
+map_Kd arcanatarot:block/ritual_materials/basalt
+
+newmtl ink
+Ka 0 0 0
+Kd 0.4 0.28 0.27 1
+map_Kd arcanatarot:block/ritual_materials/black_wax
+
+newmtl ember
+Ka 0 0 0
+Kd 1 0.55 0.25 1
+map_Kd arcanatarot:block/ritual_materials/blood
+
+newmtl root
+Ka 0 0 0
+Kd 1 0.88 0.72 1
+map_Kd arcanatarot:block/ritual_materials/hemp
+
+newmtl cloth
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/chant_cloth
+
+newmtl pig_vanilla
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd minecraft:entity/pig/pig
+
+newmtl floor_0
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_tile_0
+
+newmtl floor_1
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_tile_1
+
+newmtl floor_2
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_tile_2
+
+newmtl floor_3
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_tile_3
+
+newmtl floor_4
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_tile_4
+
+newmtl floor_5
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_tile_5
+
+newmtl floor_6
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_tile_6
+
+newmtl floor_7
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_tile_7
+
+newmtl floor_8
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_tile_8
+
+newmtl cow_hide
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/cow_hide
+
+newmtl sheep_wool
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/sheep_wool
+
+newmtl animal_face
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/animal_face
+
+newmtl bone_color
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/bone_color
+
+newmtl hoof_color
+Ka 0 0 0
+Kd 1 1 1 1
+map_Kd arcanatarot:block/ritual_materials/hoof_color

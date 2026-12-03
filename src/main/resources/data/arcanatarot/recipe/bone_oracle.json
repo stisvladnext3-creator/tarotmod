@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "arcanatarot:blank_spirit_mark"
+    },
+    {
+      "item": "minecraft:bone"
+    },
+    {
+      "item": "minecraft:echo_shard"
+    }
+  ],
+  "result": {
+    "id": "arcanatarot:bone_oracle",
+    "count": 1
+  }
+}

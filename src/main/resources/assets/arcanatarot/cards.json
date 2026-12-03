@@ -1,0 +1,943 @@
+[
+  {
+    "id": "fool",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "FALL",
+        "amount": 0.12,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "magician",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "XP",
+        "amount": 0.08,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "high_priestess",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "OXYGEN",
+        "amount": 0.25,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "empress",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "HEAL",
+        "amount": 0.1,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "emperor",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "ARMOR",
+        "amount": 1.5,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "hierophant",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "HEALTH",
+        "amount": 2,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "lovers",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "PROTECTION",
+        "amount": 0.06,
+        "condition": "HEALTHY"
+      }
+    ]
+  },
+  {
+    "id": "chariot",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "SPEED",
+        "amount": 0.08,
+        "condition": "SPRINTING"
+      }
+    ]
+  },
+  {
+    "id": "strength",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "DAMAGE",
+        "amount": 0.08,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "hermit",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "MINING",
+        "amount": 0.1,
+        "condition": "UNDERGROUND"
+      }
+    ]
+  },
+  {
+    "id": "wheel_of_fortune",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "LUCK",
+        "amount": 0.75,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "justice",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "PROTECTION",
+        "amount": 0.05,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "hanged_man",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "SAFE_FALL",
+        "amount": 1,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "death",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "DAMAGE",
+        "amount": 0.12,
+        "condition": "LOW_HEALTH"
+      }
+    ]
+  },
+  {
+    "id": "temperance",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "HEAL",
+        "amount": 0.12,
+        "condition": "STILL"
+      }
+    ]
+  },
+  {
+    "id": "devil",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "DAMAGE",
+        "amount": 0.1,
+        "condition": "NETHER"
+      }
+    ]
+  },
+  {
+    "id": "tower",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "EXPLOSION_PROTECTION",
+        "amount": 0.12,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "star",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "XP",
+        "amount": 0.1,
+        "condition": "NIGHT"
+      }
+    ]
+  },
+  {
+    "id": "moon",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "SNEAK",
+        "amount": 0.08,
+        "condition": "NIGHT"
+      }
+    ]
+  },
+  {
+    "id": "sun",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "SPEED",
+        "amount": 0.06,
+        "condition": "DAY"
+      }
+    ]
+  },
+  {
+    "id": "judgement",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "PROJECTILE_DAMAGE",
+        "amount": 0.08,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "world",
+    "major": true,
+    "suit": "major",
+    "bonuses": [
+      {
+        "stat": "MINING",
+        "amount": 0.06,
+        "condition": "ALWAYS"
+      },
+      {
+        "stat": "SPEED",
+        "amount": 0.03,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "ace_of_wands",
+    "major": false,
+    "suit": "wands",
+    "bonuses": [
+      {
+        "stat": "DAMAGE",
+        "amount": 0.03,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "two_of_wands",
+    "major": false,
+    "suit": "wands",
+    "bonuses": [
+      {
+        "stat": "SPEED",
+        "amount": 0.02,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "three_of_wands",
+    "major": false,
+    "suit": "wands",
+    "bonuses": [
+      {
+        "stat": "REACH",
+        "amount": 0.2,
+        "condition": "SURFACE"
+      }
+    ]
+  },
+  {
+    "id": "four_of_wands",
+    "major": false,
+    "suit": "wands",
+    "bonuses": [
+      {
+        "stat": "ARMOR",
+        "amount": 0.6,
+        "condition": "SURFACE"
+      }
+    ]
+  },
+  {
+    "id": "five_of_wands",
+    "major": false,
+    "suit": "wands",
+    "bonuses": [
+      {
+        "stat": "ATTACK_SPEED",
+        "amount": 0.04,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "six_of_wands",
+    "major": false,
+    "suit": "wands",
+    "bonuses": [
+      {
+        "stat": "XP",
+        "amount": 0.04,
+        "condition": "HEALTHY"
+      }
+    ]
+  },
+  {
+    "id": "seven_of_wands",
+    "major": false,
+    "suit": "wands",
+    "bonuses": [
+      {
+        "stat": "KNOCKBACK",
+        "amount": 0.05,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "eight_of_wands",
+    "major": false,
+    "suit": "wands",
+    "bonuses": [
+      {
+        "stat": "SPEED",
+        "amount": 0.05,
+        "condition": "SPRINTING"
+      }
+    ]
+  },
+  {
+    "id": "nine_of_wands",
+    "major": false,
+    "suit": "wands",
+    "bonuses": [
+      {
+        "stat": "PROTECTION",
+        "amount": 0.04,
+        "condition": "LOW_HEALTH"
+      }
+    ]
+  },
+  {
+    "id": "ten_of_wands",
+    "major": false,
+    "suit": "wands",
+    "bonuses": [
+      {
+        "stat": "MINING",
+        "amount": 0.05,
+        "condition": "SURFACE"
+      }
+    ]
+  },
+  {
+    "id": "page_of_wands",
+    "major": false,
+    "suit": "wands",
+    "bonuses": [
+      {
+        "stat": "FIRE_TIME",
+        "amount": 0.08,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "knight_of_wands",
+    "major": false,
+    "suit": "wands",
+    "bonuses": [
+      {
+        "stat": "ATTACK_SPEED",
+        "amount": 0.05,
+        "condition": "SPRINTING"
+      }
+    ]
+  },
+  {
+    "id": "queen_of_wands",
+    "major": false,
+    "suit": "wands",
+    "bonuses": [
+      {
+        "stat": "DAMAGE",
+        "amount": 0.05,
+        "condition": "DAY"
+      }
+    ]
+  },
+  {
+    "id": "king_of_wands",
+    "major": false,
+    "suit": "wands",
+    "bonuses": [
+      {
+        "stat": "DAMAGE",
+        "amount": 0.06,
+        "condition": "HEALTHY"
+      }
+    ]
+  },
+  {
+    "id": "ace_of_cups",
+    "major": false,
+    "suit": "cups",
+    "bonuses": [
+      {
+        "stat": "HEAL",
+        "amount": 0.04,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "two_of_cups",
+    "major": false,
+    "suit": "cups",
+    "bonuses": [
+      {
+        "stat": "OXYGEN",
+        "amount": 0.1,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "three_of_cups",
+    "major": false,
+    "suit": "cups",
+    "bonuses": [
+      {
+        "stat": "SWIM",
+        "amount": 0.08,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "four_of_cups",
+    "major": false,
+    "suit": "cups",
+    "bonuses": [
+      {
+        "stat": "PROTECTION",
+        "amount": 0.025,
+        "condition": "STILL"
+      }
+    ]
+  },
+  {
+    "id": "five_of_cups",
+    "major": false,
+    "suit": "cups",
+    "bonuses": [
+      {
+        "stat": "HEAL",
+        "amount": 0.07,
+        "condition": "LOW_HEALTH"
+      }
+    ]
+  },
+  {
+    "id": "six_of_cups",
+    "major": false,
+    "suit": "cups",
+    "bonuses": [
+      {
+        "stat": "HEALTH",
+        "amount": 1,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "seven_of_cups",
+    "major": false,
+    "suit": "cups",
+    "bonuses": [
+      {
+        "stat": "LUCK",
+        "amount": 0.3,
+        "condition": "RAIN"
+      }
+    ]
+  },
+  {
+    "id": "eight_of_cups",
+    "major": false,
+    "suit": "cups",
+    "bonuses": [
+      {
+        "stat": "SPEED",
+        "amount": 0.04,
+        "condition": "WATER"
+      }
+    ]
+  },
+  {
+    "id": "nine_of_cups",
+    "major": false,
+    "suit": "cups",
+    "bonuses": [
+      {
+        "stat": "HEAL",
+        "amount": 0.05,
+        "condition": "HEALTHY"
+      }
+    ]
+  },
+  {
+    "id": "ten_of_cups",
+    "major": false,
+    "suit": "cups",
+    "bonuses": [
+      {
+        "stat": "ARMOR",
+        "amount": 0.8,
+        "condition": "WATER"
+      }
+    ]
+  },
+  {
+    "id": "page_of_cups",
+    "major": false,
+    "suit": "cups",
+    "bonuses": [
+      {
+        "stat": "OXYGEN",
+        "amount": 0.15,
+        "condition": "SNEAKING"
+      }
+    ]
+  },
+  {
+    "id": "knight_of_cups",
+    "major": false,
+    "suit": "cups",
+    "bonuses": [
+      {
+        "stat": "SWIM",
+        "amount": 0.12,
+        "condition": "SPRINTING"
+      }
+    ]
+  },
+  {
+    "id": "queen_of_cups",
+    "major": false,
+    "suit": "cups",
+    "bonuses": [
+      {
+        "stat": "HEAL",
+        "amount": 0.08,
+        "condition": "NIGHT"
+      }
+    ]
+  },
+  {
+    "id": "king_of_cups",
+    "major": false,
+    "suit": "cups",
+    "bonuses": [
+      {
+        "stat": "SUBMERGED_MINING",
+        "amount": 0.04,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "ace_of_swords",
+    "major": false,
+    "suit": "swords",
+    "bonuses": [
+      {
+        "stat": "ATTACK_SPEED",
+        "amount": 0.03,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "two_of_swords",
+    "major": false,
+    "suit": "swords",
+    "bonuses": [
+      {
+        "stat": "PROTECTION",
+        "amount": 0.03,
+        "condition": "SNEAKING"
+      }
+    ]
+  },
+  {
+    "id": "three_of_swords",
+    "major": false,
+    "suit": "swords",
+    "bonuses": [
+      {
+        "stat": "DAMAGE",
+        "amount": 0.05,
+        "condition": "LOW_HEALTH"
+      }
+    ]
+  },
+  {
+    "id": "four_of_swords",
+    "major": false,
+    "suit": "swords",
+    "bonuses": [
+      {
+        "stat": "HEAL",
+        "amount": 0.06,
+        "condition": "STILL"
+      }
+    ]
+  },
+  {
+    "id": "five_of_swords",
+    "major": false,
+    "suit": "swords",
+    "bonuses": [
+      {
+        "stat": "PROJECTILE_DAMAGE",
+        "amount": 0.04,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "six_of_swords",
+    "major": false,
+    "suit": "swords",
+    "bonuses": [
+      {
+        "stat": "FALL",
+        "amount": 0.06,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "seven_of_swords",
+    "major": false,
+    "suit": "swords",
+    "bonuses": [
+      {
+        "stat": "SNEAK",
+        "amount": 0.04,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "eight_of_swords",
+    "major": false,
+    "suit": "swords",
+    "bonuses": [
+      {
+        "stat": "ARMOR",
+        "amount": 0.8,
+        "condition": "LOW_HEALTH"
+      }
+    ]
+  },
+  {
+    "id": "nine_of_swords",
+    "major": false,
+    "suit": "swords",
+    "bonuses": [
+      {
+        "stat": "PROTECTION",
+        "amount": 0.04,
+        "condition": "NIGHT"
+      }
+    ]
+  },
+  {
+    "id": "ten_of_swords",
+    "major": false,
+    "suit": "swords",
+    "bonuses": [
+      {
+        "stat": "KNOCKBACK",
+        "amount": 0.06,
+        "condition": "LOW_HEALTH"
+      }
+    ]
+  },
+  {
+    "id": "page_of_swords",
+    "major": false,
+    "suit": "swords",
+    "bonuses": [
+      {
+        "stat": "PROJECTILE_DAMAGE",
+        "amount": 0.05,
+        "condition": "SURFACE"
+      }
+    ]
+  },
+  {
+    "id": "knight_of_swords",
+    "major": false,
+    "suit": "swords",
+    "bonuses": [
+      {
+        "stat": "SPEED",
+        "amount": 0.04,
+        "condition": "HEALTHY"
+      }
+    ]
+  },
+  {
+    "id": "queen_of_swords",
+    "major": false,
+    "suit": "swords",
+    "bonuses": [
+      {
+        "stat": "ATTACK_SPEED",
+        "amount": 0.05,
+        "condition": "NIGHT"
+      }
+    ]
+  },
+  {
+    "id": "king_of_swords",
+    "major": false,
+    "suit": "swords",
+    "bonuses": [
+      {
+        "stat": "DAMAGE",
+        "amount": 0.05,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "ace_of_pentacles",
+    "major": false,
+    "suit": "pentacles",
+    "bonuses": [
+      {
+        "stat": "MINING",
+        "amount": 0.04,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "two_of_pentacles",
+    "major": false,
+    "suit": "pentacles",
+    "bonuses": [
+      {
+        "stat": "XP",
+        "amount": 0.03,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "three_of_pentacles",
+    "major": false,
+    "suit": "pentacles",
+    "bonuses": [
+      {
+        "stat": "REACH",
+        "amount": 0.15,
+        "condition": "UNDERGROUND"
+      }
+    ]
+  },
+  {
+    "id": "four_of_pentacles",
+    "major": false,
+    "suit": "pentacles",
+    "bonuses": [
+      {
+        "stat": "ARMOR",
+        "amount": 0.7,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "five_of_pentacles",
+    "major": false,
+    "suit": "pentacles",
+    "bonuses": [
+      {
+        "stat": "PROTECTION",
+        "amount": 0.04,
+        "condition": "UNDERGROUND"
+      }
+    ]
+  },
+  {
+    "id": "six_of_pentacles",
+    "major": false,
+    "suit": "pentacles",
+    "bonuses": [
+      {
+        "stat": "XP",
+        "amount": 0.05,
+        "condition": "SURFACE"
+      }
+    ]
+  },
+  {
+    "id": "seven_of_pentacles",
+    "major": false,
+    "suit": "pentacles",
+    "bonuses": [
+      {
+        "stat": "MINING",
+        "amount": 0.05,
+        "condition": "SNEAKING"
+      }
+    ]
+  },
+  {
+    "id": "eight_of_pentacles",
+    "major": false,
+    "suit": "pentacles",
+    "bonuses": [
+      {
+        "stat": "MINING",
+        "amount": 0.06,
+        "condition": "UNDERGROUND"
+      }
+    ]
+  },
+  {
+    "id": "nine_of_pentacles",
+    "major": false,
+    "suit": "pentacles",
+    "bonuses": [
+      {
+        "stat": "LUCK",
+        "amount": 0.4,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "ten_of_pentacles",
+    "major": false,
+    "suit": "pentacles",
+    "bonuses": [
+      {
+        "stat": "TOUGHNESS",
+        "amount": 0.8,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "page_of_pentacles",
+    "major": false,
+    "suit": "pentacles",
+    "bonuses": [
+      {
+        "stat": "SUBMERGED_MINING",
+        "amount": 0.03,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "knight_of_pentacles",
+    "major": false,
+    "suit": "pentacles",
+    "bonuses": [
+      {
+        "stat": "KNOCKBACK",
+        "amount": 0.04,
+        "condition": "ALWAYS"
+      }
+    ]
+  },
+  {
+    "id": "queen_of_pentacles",
+    "major": false,
+    "suit": "pentacles",
+    "bonuses": [
+      {
+        "stat": "HEALTH",
+        "amount": 1,
+        "condition": "HEALTHY"
+      }
+    ]
+  },
+  {
+    "id": "king_of_pentacles",
+    "major": false,
+    "suit": "pentacles",
+    "bonuses": [
+      {
+        "stat": "XP",
+        "amount": 0.06,
+        "condition": "UNDERGROUND"
+      }
+    ]
+  }
+]

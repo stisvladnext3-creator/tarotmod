@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "pattern": [
+    "CBC",
+    "PAP",
+    "PGP"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:white_candle"
+    },
+    "B": {
+      "item": "minecraft:bone_block"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    }
+  },
+  "result": {
+    "id": "arcanatarot:tarot_table",
+    "count": 1
+  }
+}

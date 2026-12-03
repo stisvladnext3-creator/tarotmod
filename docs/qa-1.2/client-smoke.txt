@@ -1,0 +1,21 @@
+MODELS 246 native item models with valid textures
+STAGE 1
+STAGE 2
+STAGE 3
+STAGE 4
+STAGE 5
+STAGE 6
+STAGE 61
+STAGE 62
+STAGE 7
+STAGE 8
+STAGE 9
+STAGE 10
+STAGE 11
+STAGE 12
+STAGE 13
+STAGE 14
+STAGE 15
+STAGE 16
+SUCCESS: 246 models, held incense, holder transfer, aura, inventory button, belt slot, B, G, server targeting, cooldown and JEI
+STAGE 99

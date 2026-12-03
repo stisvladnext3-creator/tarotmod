@@ -1,0 +1,18 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "arcanatarot:item/calcined_salt_icon"
+  },
+  "base": {
+    "parent": "arcanatarot:item/native/calcined_salt"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "arcanatarot:item/calcined_salt_icon"
+      }
+    }
+  }
+}

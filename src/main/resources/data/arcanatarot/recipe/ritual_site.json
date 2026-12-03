@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "OCO",
+    "RAR",
+    "SSS"
+  ],
+  "key": {
+    "O": {
+      "item": "minecraft:chain"
+    },
+    "C": {
+      "item": "minecraft:candle"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "S": {
+      "item": "minecraft:deepslate_bricks"
+    }
+  },
+  "result": {
+    "id": "arcanatarot:ritual_site",
+    "count": 1
+  }
+}

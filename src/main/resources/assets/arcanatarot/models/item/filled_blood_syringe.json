@@ -1,0 +1,18 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "arcanatarot:item/filled_blood_syringe_icon"
+  },
+  "base": {
+    "parent": "arcanatarot:item/native/filled_blood_syringe"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "arcanatarot:item/filled_blood_syringe_icon"
+      }
+    }
+  }
+}

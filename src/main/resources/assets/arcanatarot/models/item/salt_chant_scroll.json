@@ -1,0 +1,18 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "arcanatarot:item/salt_chant_scroll_icon"
+  },
+  "base": {
+    "parent": "arcanatarot:item/native/salt_chant_scroll"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "arcanatarot:item/salt_chant_scroll_icon"
+      }
+    }
+  }
+}
