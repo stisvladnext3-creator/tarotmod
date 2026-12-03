@@ -1,0 +1,202 @@
+{
+  "mobs": [
+    "zombie",
+    "husk",
+    "drowned",
+    "zombie_villager",
+    "skeleton",
+    "stray",
+    "bogged",
+    "pillager",
+    "vindicator",
+    "witch",
+    "spider",
+    "cave_spider",
+    "enderman",
+    "guardian",
+    "creeper",
+    "piglin",
+    "zombified_piglin",
+    "hoglin",
+    "zoglin",
+    "cat",
+    "ocelot",
+    "horse",
+    "donkey",
+    "mule",
+    "camel",
+    "llama",
+    "trader_llama",
+    "wolf",
+    "fox",
+    "goat",
+    "skeleton_horse",
+    "zombie_horse",
+    "cow",
+    "mooshroom",
+    "pig",
+    "sheep",
+    "armadillo",
+    "panda",
+    "polar_bear",
+    "axolotl",
+    "cod",
+    "salmon",
+    "tropical_fish",
+    "pufferfish",
+    "squid",
+    "glow_squid",
+    "dolphin",
+    "turtle",
+    "tadpole",
+    "frog",
+    "chicken",
+    "parrot",
+    "phantom",
+    "bat",
+    "bee",
+    "allay",
+    "rabbit",
+    "slime",
+    "blaze",
+    "ghast",
+    "magma_cube",
+    "strider",
+    "villager",
+    "wandering_trader",
+    "silverfish",
+    "endermite",
+    "sniffer",
+    "iron_golem",
+    "snow_golem",
+    "ravager",
+    "breeze",
+    "evoker",
+    "illusioner",
+    "vex",
+    "elder_guardian",
+    "ender_dragon",
+    "warden",
+    "wither",
+    "wither_skeleton",
+    "shulker",
+    "giant",
+    "piglin_brute"
+  ],
+  "groups": {
+    "VEIL": [
+      "zombie",
+      "husk",
+      "drowned",
+      "zombie_villager",
+      "skeleton",
+      "stray",
+      "bogged",
+      "pillager",
+      "vindicator",
+      "witch",
+      "spider",
+      "cave_spider",
+      "enderman",
+      "guardian",
+      "creeper",
+      "piglin",
+      "zombified_piglin",
+      "hoglin",
+      "zoglin"
+    ],
+    "REPEL": [
+      "cat",
+      "ocelot"
+    ],
+    "SPEED": [
+      "horse",
+      "donkey",
+      "mule",
+      "camel",
+      "llama",
+      "trader_llama",
+      "wolf",
+      "fox",
+      "goat",
+      "skeleton_horse",
+      "zombie_horse"
+    ],
+    "ARMOR": [
+      "cow",
+      "mooshroom",
+      "pig",
+      "sheep",
+      "armadillo",
+      "panda",
+      "polar_bear"
+    ],
+    "WATER": [
+      "axolotl",
+      "cod",
+      "salmon",
+      "tropical_fish",
+      "pufferfish",
+      "squid",
+      "glow_squid",
+      "dolphin",
+      "turtle",
+      "tadpole",
+      "frog"
+    ],
+    "FALL": [
+      "chicken",
+      "parrot",
+      "phantom",
+      "bat",
+      "bee",
+      "allay",
+      "rabbit",
+      "slime"
+    ],
+    "FIRE": [
+      "blaze",
+      "ghast",
+      "magma_cube",
+      "strider"
+    ],
+    "LUCK": [
+      "villager",
+      "wandering_trader"
+    ],
+    "MINING": [
+      "silverfish",
+      "endermite",
+      "sniffer"
+    ],
+    "KNOCKBACK": [
+      "iron_golem",
+      "snow_golem",
+      "ravager",
+      "breeze"
+    ],
+    "MAGIC": [
+      "evoker",
+      "illusioner",
+      "vex",
+      "elder_guardian"
+    ],
+    "BLAST": [
+      "ender_dragon"
+    ],
+    "SONIC": [
+      "warden"
+    ],
+    "WITHER": [
+      "wither",
+      "wither_skeleton"
+    ],
+    "LEVITATION": [
+      "shulker"
+    ],
+    "DAMAGE": [
+      "giant",
+      "piglin_brute"
+    ]
+  }
+}
