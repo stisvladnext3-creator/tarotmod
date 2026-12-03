@@ -1,0 +1,19 @@
+{
+  "version": "1.4.1+mc1.21.1",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.262",
+  "java": 21,
+  "gradle": "9.2.1",
+  "jar": "arcana-tarot-1.4.1+mc1.21.1.jar",
+  "jar_sha256": "5a02e7eb6a4dfe12440d35538e443103db8a7cefcea46d36cf343747b4210bda",
+  "server_tests_passed": 66,
+  "client_hand_cases_passed": 21,
+  "client_hand_visual_review": "passed; right/left/offhand, blood visible, skin and translucent sleeve",
+  "client_ritual_qa_passed": true,
+  "jei": "19.64.0.455",
+  "json_resources_checked": 582,
+  "native_obj_meshes": 19,
+  "knife_model": "shared generated sprite, no separate knife mesh",
+  "source_symbol": "Wiccan pentacle, official VA Emblem 37",
+  "date_utc": "2026-10-19T11:14:17.565492+00:00"
+}

@@ -1,0 +1,723 @@
+[
+  {
+    "id": "fool",
+    "title": "File:RWS Tarot 00 Fool.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_00_Fool.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/RWS_Tarot_00_Fool.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "magician",
+    "title": "File:RWS Tarot 01 Magician.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_01_Magician.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/RWS_Tarot_01_Magician.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "high_priestess",
+    "title": "File:RWS Tarot 02 High Priestess.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_02_High_Priestess.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/RWS_Tarot_02_High_Priestess.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "empress",
+    "title": "File:RWS Tarot 03 Empress.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_03_Empress.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/RWS_Tarot_03_Empress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "emperor",
+    "title": "File:RWS Tarot 04 Emperor.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_04_Emperor.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/RWS_Tarot_04_Emperor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "hierophant",
+    "title": "File:RWS Tarot 05 Hierophant.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_05_Hierophant.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/RWS_Tarot_05_Hierophant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "lovers",
+    "title": "File:RWS Tarot 06 Lovers.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_06_Lovers.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/RWS_Tarot_06_Lovers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "chariot",
+    "title": "File:RWS Tarot 07 Chariot.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_07_Chariot.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/RWS_Tarot_07_Chariot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "strength",
+    "title": "File:RWS Tarot 08 Strength.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_08_Strength.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/RWS_Tarot_08_Strength.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "hermit",
+    "title": "File:RWS Tarot 09 Hermit.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_09_Hermit.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/RWS_Tarot_09_Hermit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "wheel_of_fortune",
+    "title": "File:RWS Tarot 10 Wheel of Fortune.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_10_Wheel_of_Fortune.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/RWS_Tarot_10_Wheel_of_Fortune.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "justice",
+    "title": "File:RWS Tarot 11 Justice.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_11_Justice.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/RWS_Tarot_11_Justice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "hanged_man",
+    "title": "File:RWS Tarot 12 Hanged Man.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_12_Hanged_Man.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/RWS_Tarot_12_Hanged_Man.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "death",
+    "title": "File:RWS Tarot 13 Death.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_13_Death.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/RWS_Tarot_13_Death.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "temperance",
+    "title": "File:RWS Tarot 14 Temperance.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_14_Temperance.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/RWS_Tarot_14_Temperance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "devil",
+    "title": "File:RWS Tarot 15 Devil.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_15_Devil.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/RWS_Tarot_15_Devil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "tower",
+    "title": "File:RWS Tarot 16 Tower.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_16_Tower.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/RWS_Tarot_16_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "star",
+    "title": "File:RWS Tarot 17 Star.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_17_Star.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/RWS_Tarot_17_Star.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "moon",
+    "title": "File:RWS Tarot 18 Moon.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_18_Moon.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/RWS_Tarot_18_Moon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "sun",
+    "title": "File:RWS Tarot 19 Sun.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_19_Sun.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/RWS_Tarot_19_Sun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "judgement",
+    "title": "File:RWS Tarot 20 Judgement.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_20_Judgement.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/RWS_Tarot_20_Judgement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "world",
+    "title": "File:RWS Tarot 21 World.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RWS_Tarot_21_World.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/RWS_Tarot_21_World.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "ace_of_wands",
+    "title": "File:Wands01.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands01.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Wands01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "two_of_wands",
+    "title": "File:Wands02.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands02.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Wands02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "three_of_wands",
+    "title": "File:Wands03.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands03.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Wands03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "four_of_wands",
+    "title": "File:Wands04.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands04.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Wands04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "five_of_wands",
+    "title": "File:Wands05.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands05.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Wands05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "six_of_wands",
+    "title": "File:Wands06.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands06.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Wands06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "seven_of_wands",
+    "title": "File:Wands07.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands07.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Wands07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "eight_of_wands",
+    "title": "File:Wands08.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands08.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Wands08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "nine_of_wands",
+    "title": "File:Wands09.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands09.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Wands09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "ten_of_wands",
+    "title": "File:Wands10.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands10.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Wands10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "page_of_wands",
+    "title": "File:Wands11.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands11.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Wands11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "knight_of_wands",
+    "title": "File:Wands12.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands12.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Wands12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "queen_of_wands",
+    "title": "File:Wands13.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands13.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Wands13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "king_of_wands",
+    "title": "File:Wands14.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wands14.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Wands14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "ace_of_cups",
+    "title": "File:Cups01.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups01.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Cups01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "two_of_cups",
+    "title": "File:Cups02.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups02.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Cups02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "three_of_cups",
+    "title": "File:Cups03.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups03.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Cups03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "four_of_cups",
+    "title": "File:Cups04.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups04.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Cups04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "five_of_cups",
+    "title": "File:Cups05.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups05.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Cups05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "six_of_cups",
+    "title": "File:Cups06.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups06.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Cups06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "seven_of_cups",
+    "title": "File:Cups07.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups07.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Cups07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "eight_of_cups",
+    "title": "File:Cups08.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups08.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Cups08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "nine_of_cups",
+    "title": "File:Cups09.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups09.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cups09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "ten_of_cups",
+    "title": "File:Cups10.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups10.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Cups10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "page_of_cups",
+    "title": "File:Cups11.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups11.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Cups11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "knight_of_cups",
+    "title": "File:Cups12.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups12.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Cups12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "queen_of_cups",
+    "title": "File:Cups13.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups13.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Cups13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "king_of_cups",
+    "title": "File:Cups14.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cups14.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Cups14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "ace_of_swords",
+    "title": "File:Swords01.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords01.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Swords01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "two_of_swords",
+    "title": "File:Swords02.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords02.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Swords02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "three_of_swords",
+    "title": "File:Swords03.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords03.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Swords03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "four_of_swords",
+    "title": "File:Swords04.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords04.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Swords04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "five_of_swords",
+    "title": "File:Swords05.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords05.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Swords05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "six_of_swords",
+    "title": "File:Swords06.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords06.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Swords06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "seven_of_swords",
+    "title": "File:Swords07.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords07.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Swords07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "eight_of_swords",
+    "title": "File:Swords08.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords08.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Swords08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "nine_of_swords",
+    "title": "File:Swords09.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords09.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Swords09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "ten_of_swords",
+    "title": "File:Swords10.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords10.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Swords10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "page_of_swords",
+    "title": "File:Swords11.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords11.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Swords11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "knight_of_swords",
+    "title": "File:Swords12.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords12.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Swords12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "queen_of_swords",
+    "title": "File:Swords13.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords13.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Swords13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "king_of_swords",
+    "title": "File:Swords14.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Swords14.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Swords14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "ace_of_pentacles",
+    "title": "File:Pents01.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents01.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Pents01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "two_of_pentacles",
+    "title": "File:Pents02.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents02.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Pents02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "three_of_pentacles",
+    "title": "File:Pents03.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents03.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Pents03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "four_of_pentacles",
+    "title": "File:Pents04.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents04.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Pents04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "five_of_pentacles",
+    "title": "File:Pents05.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents05.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Pents05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "six_of_pentacles",
+    "title": "File:Pents06.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents06.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Pents06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "seven_of_pentacles",
+    "title": "File:Pents07.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents07.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Pents07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "eight_of_pentacles",
+    "title": "File:Pents08.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents08.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Pents08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "nine_of_pentacles",
+    "title": "File:Pents09.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents09.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Pents09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "ten_of_pentacles",
+    "title": "File:Pents10.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents10.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Pents10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "page_of_pentacles",
+    "title": "File:Pents11.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents11.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Pents11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "knight_of_pentacles",
+    "title": "File:Pents12.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents12.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Pents12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "queen_of_pentacles",
+    "title": "File:Pents13.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents13.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Pents13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "king_of_pentacles",
+    "title": "File:Pents14.jpg",
+    "author": "Pamela Colman Smith (1878–1951)",
+    "date": "1909/1910",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pents14.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Pents14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "id": "visual_assets_1_4_0",
+    "title": "Ritual objects, scrolls and materials",
+    "author": "Arcana Tarot project; original raster assets generated with OpenAI ImageGen",
+    "date": "2026-10-18",
+    "source": "art-source/visual-1.4.0-generations.json",
+    "geometry_source": "tools/native_visuals.py",
+    "license": "Original project assets; see LICENSE"
+  },
+  {
+    "id": "visual_assets_1_4_1",
+    "title": "Amethyst ritual knife, pentacle spirit seal and cubic carcass icon",
+    "author": "Arcana Tarot project; original sprites generated with OpenAI ImageGen",
+    "date": "2026-10-19",
+    "source": "art-source/visual-1.4.1-generations.json",
+    "knife_reference": "User-supplied carved amethyst knife photograph",
+    "symbol_source": "https://www.cem.va.gov/cem/hmm/emblems.asp",
+    "license": "Original project assets; see LICENSE"
+  }
+]

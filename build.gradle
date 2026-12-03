@@ -1,0 +1,56 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+group = 'com.arcanatarot'
+version = '1.4.1+mc1.21.1'
+base { archivesName = 'arcana-tarot' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+java.withSourcesJar()
+neoForge {
+    version = '21.1.262'
+    runs {
+        client { client() }
+        clientSmoke {
+            client()
+            systemProperty 'arcanatarot.ritualSmoke', 'true'
+            programArguments.addAll '--quickPlaySingleplayer', 'arcana-tarot-qa', '--width', '1100', '--height', '800'
+        }
+        clientResume {
+            client()
+            systemProperty 'arcanatarot.resumeSmoke', 'true'
+            programArguments.addAll '--quickPlaySingleplayer', 'arcana-tarot-qa', '--width', '1100', '--height', '800'
+        }
+        clientVisual {
+            client()
+            systemProperty 'arcanatarot.ritualSmoke', 'true'
+            programArguments.addAll '--quickPlaySingleplayer', 'arcana-tarot-qa', '--width', '1400', '--height', '960'
+        }
+        clientHands {
+            client()
+            systemProperty 'arcanatarot.handSmoke', 'true'
+            programArguments.addAll '--quickPlaySingleplayer', 'arcana-tarot-qa', '--width', '1400', '--height', '960'
+        }
+        server { server(); programArgument '--nogui' }
+        gameTestServer {
+            type = 'gameTestServer'
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'arcanatarot'
+        }
+        configureEach { logLevel = org.slf4j.event.Level.INFO }
+    }
+    mods { arcanatarot { sourceSet(sourceSets.main) } }
+}
+repositories { maven { url = 'https://maven.blamejared.com' } }
+dependencies {
+    // Local official API avoids a separate maven.blamejared.com download during compilation.
+    if (file('libs/jei-1.21.1-common-api-19.64.0.455.jar').exists()) compileOnly files('libs/jei-1.21.1-common-api-19.64.0.455.jar')
+    else compileOnly 'mezz.jei:jei-1.21.1-common-api:19.64.0.455'
+    if (project.hasProperty('withJei')) runtimeOnly 'mezz.jei:jei-1.21.1-neoforge:19.64.0.455'
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.named('jar') {
+    exclude 'com/arcanatarot/test/**'
+    exclude 'data/arcanatarot/structure/test_empty.nbt'
+    from(['ART_CREDITS.json', 'LICENSE', 'SOURCES.md', 'WITCHCRAFT_GUIDE.md', 'CHANGELOG_1.2.0.md', 'CHANGELOG_1.3.0.md', 'CHANGELOG_1.4.0.md', 'CHANGELOG_1.4.1.md', 'RITUALS_GUIDE.md', 'art-source/visual-1.4.1-generations.json', 'art-source/visual-1.4.0-generations.json', 'art-source/ritual-art-credit.json', 'art-source/voodoo-art-credit.json']) { into 'META-INF/arcanatarot' }
+}
+tasks.named('sourcesJar') { exclude 'com/arcanatarot/test/**' }
