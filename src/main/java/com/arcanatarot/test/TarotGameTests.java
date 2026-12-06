@@ -149,6 +149,15 @@ public final class TarotGameTests {
         ArcanaTarot.PACK.get().use(h.getLevel(),p,InteractionHand.MAIN_HAND);
         h.assertTrue(pack.getCount()==1&&p.getInventory().contains(new ItemStack(ArcanaTarot.CARDS.get("high_priestess").get())),"Only missing card revealed and one pack consumed");h.succeed();
     }
+    @GameTest(template="test_empty") public static void singlePackResultSurvivesHandReplacement(GameTestHelper h){
+        ServerPlayer p=player(h);ItemStack d=deck();DeckState.remove(d,"high_priestess");p.getInventory().setItem(0,d);
+        p.getInventory().setItem(1,new ItemStack(ArcanaTarot.PACK.get()));p.getInventory().selected=1;
+        var result=ArcanaTarot.PACK.get().use(h.getLevel(),p,InteractionHand.MAIN_HAND);
+        // The server applies the returned stack to the hand after Item.use().
+        p.setItemInHand(InteractionHand.MAIN_HAND,result.getObject());
+        h.assertTrue(p.getItemInHand(InteractionHand.MAIN_HAND).isEmpty(),"The single pack is consumed");
+        h.assertTrue(p.getInventory().contains(new ItemStack(ArcanaTarot.CARDS.get("high_priestess").get())),"The revealed card is retained after the hand result is applied");h.succeed();
+    }
     @GameTest(template="test_empty") public static void dungeonSearchFindsAnActualSpawner(GameTestHelper h){
         BlockPos pos=h.absolutePos(new BlockPos(5,2,5));h.getLevel().setBlock(pos,Blocks.SPAWNER.defaultBlockState(),3);
         var task=new DivinationSearch.StructureTask(h.getLevel(),pos,List.of());

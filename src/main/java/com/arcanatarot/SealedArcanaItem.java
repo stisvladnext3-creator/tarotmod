@@ -18,8 +18,11 @@ public final class SealedArcanaItem extends Item {
             if(!minors.isEmpty()&&level.random.nextFloat()>.20f)pool=minors;
             CardCatalog.Card chosen=pool.get(level.random.nextInt(pool.size()));
             ItemStack card=new ItemStack(ArcanaTarot.CARDS.get(chosen.id()).get());
-            if(!player.getAbilities().instabuild)held.shrink(1);
+            // Keep the sealed stack non-empty while inserting the reward. Otherwise
+            // Inventory.addItem can reuse the hand slot and the use result would
+            // overwrite the newly inserted card with the consumed empty stack.
             if(!player.addItem(card))player.drop(card,false);
+            if(!player.getAbilities().instabuild)held.shrink(1);
             player.displayClientMessage(Component.translatable("message.arcanatarot.unsealed",chosen.name()),true);
         }
         return InteractionResultHolder.sidedSuccess(held,level.isClientSide());
